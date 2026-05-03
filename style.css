@@ -1,0 +1,96 @@
+/* General Page Styling */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f4f9;
+    color: #333;
+    line-height: 1.6;
+    margin: 0;
+    padding: 40px 20px;
+}
+
+/* Main Container to center content */
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    padding: 30px 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+/* Top Section Styling */
+.top-section h1 {
+    color: #2c3e50;
+    font-size: 2.5rem;
+    margin-top: 0;
+    border-bottom: 2px solid #3498db;
+    padding-bottom: 10px;
+}
+
+.top-section p {
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+}
+
+/* Image Section Styling */
+.image-section {
+    text-align: center;
+    margin: 30px 0;
+    padding: 20px 0;
+    border-top: 1px solid #eee;
+    border-bottom: 1px solid #eee;
+}
+
+.image-section img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    margin-bottom: 20px;
+}
+
+/* Trivia Section Styling */
+.trivia-section h2 {
+    color: #2c3e50;
+    font-size: 1.8rem;
+}
+
+.trivia-section ol {
+    background-color: #f8f9fa;
+    padding: 20px 20px 20px 40px;
+    border-radius: 8px;
+    border-left: 5px solid #e74c3c;
+}
+
+.trivia-section li {
+    margin-bottom: 15px;
+    font-size: 1.05rem;
+}
+
+.trivia-section li:last-child {
+    margin-bottom: 0;
+}
+
+/* Button/Link Styling */
+.link-btn {
+    display: inline-block;
+    background-color: #3498db;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.link-btn:hover {
+    background-color: #2980b9;
+}
+
+.secondary-btn {
+    background-color: #e74c3c;
+}
+
+.secondary-btn:hover {
+    background-color: #c0392b;
+}
